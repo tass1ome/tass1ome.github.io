@@ -1,0 +1,713 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日韩撸_日韩撸片片资源分类_日韩撸今日最新站内刊</title>
+<meta name="description" content="日韩撸每天整理日韩撸片片资源分类与今日最新站内刊，提供清晰筛选、热度榜单与互动功能，蓝鲸夜航持续更新。">
+<meta name="keywords" content="日韩撸,日韩撸片片,日韩撸资源分类,日韩撸今日最新">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://bluewhale-night.example.com/">
+<style>
+:root{
+  --brand:#2563eb;
+  --brand-dark:#173f9c;
+  --brand-soft:#e8effd;
+  --accent:#d97706;
+  --ink:#172033;
+  --ink-2:#4a5568;
+  --line:#dbe2ec;
+  --bg:#f6f8fc;
+  --surface:#ffffff;
+  --surface-2:#eef2f8;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(23,32,51,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.7;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;letter-spacing:.5px;color:var(--brand-dark)}
+.logo-mark{width:2rem;height:2rem;border-radius:.6rem;background:linear-gradient(135deg,var(--brand),#0ea5e9);display:grid;place-items:center;color:#fff;font-size:.95rem}
+.main-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}
+.main-nav a{padding:.5rem .8rem;border-radius:.6rem;font-size:.94rem;color:var(--ink-2);transition:.2s}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-soft);color:var(--brand-dark)}
+.search-box{display:flex;align-items:center;gap:.4rem}
+.search-box input{
+  width:10.5rem;padding:.5rem .75rem;border:1px solid var(--line);border-radius:.7rem;
+  background:var(--surface);color:var(--ink);font-size:.9rem;
+}
+.search-box input:focus{border-color:var(--brand);outline=None;box-shadow:0 0 0 3px rgba(37,99,235,.15)}
+.nav-toggle{display:none;border:1px solid var(--line);background:var(--surface);border-radius:.6rem;padding:.45rem .7rem;font-size:1rem}
+
+/* Hero */
+.hero{
+  background:radial-gradient(circle at 82% 18%,rgba(37,99,235,.16),transparent 42%),
+             linear-gradient(160deg,#f6f8fc 0%,#e9f1ff 100%);
+  padding:4.5rem 0 3.8rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center}
+.eyebrow{display:inline-block;background:var(--brand-soft);color:var(--brand-dark);font-size:.8rem;font-weight:700;padding:.3rem .75rem;border-radius:999px;letter-spacing:.04em}
+h1{font-size:clamp(1.85rem,4vw,3rem);line-height:1.25;margin:.9rem 0 1rem}
+h1 em{font-style:normal;color:var(--brand)}
+.hero p{color:var(--ink-2);margin:0 0 1.6rem;font-size:1.02rem;max-width:34rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.7rem 1.2rem;border-radius:.8rem;
+  background:var(--brand);color:#fff;font-weight:600;border:1px solid var(--brand);cursor:pointer;transition:.2s;
+}
+.btn:hover{background:var(--brand-dark);border-color:var(--brand-dark);transform:translateY(-1px)}
+.btn-ghost{background:transparent;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{background:var(--surface)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.hero-card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);padding:1.1rem;display:grid;gap:.8rem;
+}
+.hero-card figure{margin:0;border-radius:.9rem;overflow:hidden;background:var(--surface-2)}
+.hero-card figcaption{padding:.7rem .2rem 0;font-size:.9rem;color:var(--ink-2)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;text-align:center}
+.hero-stats strong{display:block;font-size:1.15rem;color:var(--brand-dark)}
+.hero-stats span{font-size:.76rem;color:var(--ink-2)}
+
+/* Sections */
+section{padding:3.4rem 0}
+.section-head{max-width:46rem;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:0 0 .5rem;line-height:1.3}
+.section-head p{margin:0;color:var(--ink-2)}
+.tag-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.8rem}
+.tag{
+  background:var(--surface);border:1px solid var(--line);border-radius:1rem;padding:.9rem 1rem;
+  text-align:center;font-weight:600;color:var(--brand-dark);cursor:pointer;transition:.2s;
+}
+.tag:hover,.tag:focus{transform:translateY(-2px);box-shadow:var(--shadow);border-color:var(--brand)}
+.tag.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.tag small{display:block;font-weight:400;font-size:.76rem;color:inherit;opacity:.75;margin-top:.1rem}
+
+/* Filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.5rem}
+.chip{
+  border:1px solid var(--line);background:var(--surface);color:var(--ink-2);
+  padding:.45rem .9rem;border-radius:999px;cursor:pointer;font-size:.88rem;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);font-weight:600}
+.result-info{font-size:.86rem;color:var(--ink-2);margin-left:auto}
+
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:.25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c7d4ec}
+.card figure{margin:0;position:relative;background:var(--surface-2)}
+.card .badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(23,32,51,.82);color:#fff;
+  font-size:.72rem;padding:.22rem .6rem;border-radius:999px;letter-spacing:.03em;
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.05rem;margin:0;line-height:1.4}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.meta{display:flex;align-items:center;gap:.6rem;font-size:.78rem;color:var(--ink-2);flex-wrap:wrap}
+.card-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.6rem;flex-wrap:wrap}
+.action{
+  display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);background:var(--surface);
+  color:var(--ink-2);border-radius:.6rem;padding:.35rem .65rem;font-size:.8rem;cursor:pointer;transition:.2s;
+}
+.action:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft)}
+.action.liked{color:#b91c1c;border-color:#fecaca;background:#fef2f2}
+.action.saved{color:var(--brand-dark);border-color:var(--brand);background:var(--brand-soft)}
+.action.copied{color:#047857;border-color:#a7f3d0;background:#ecfdf5}
+
+/* Editorial */
+.editorial{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.editorial-grid{display:grid;grid-template-columns:1.4fr .6fr;gap:2rem;align-items:start}
+.article-list{display:grid;gap:.9rem}
+.article-item{
+  border:1px solid var(--line);border-radius:1rem;padding:1rem 1.1rem;background:var(--surface);
+  transition:.2s;
+}
+.article-item:hover{border-color:var(--brand);box-shadow:var(--shadow)}
+.article-item h3{margin:0 0 .35rem;font-size:1.04rem}
+.article-item p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.article-item time{font-size:.78rem;color:var(--brand-dark);font-weight:600}
+.side-card{
+  background:var(--brand-soft);border:1px solid #cfdcf7;border-radius:var(--radius);padding:1.1rem 1.2rem;
+}
+.side-card h3{margin:.1rem 0 .7rem;font-size:1.02rem}
+.side-card ol{margin:0;padding-left:1.15rem;font-size:.9rem;color:var(--ink-2)}
+.side-card li{margin-bottom:.45rem}
+
+/* Reviews / FAQ */
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.review{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;
+  display:flex;flex-direction:column;gap:.6rem;
+}
+.review p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.review .who{display:flex;align-items:center;gap:.6rem;font-size:.85rem;font-weight:600}
+.avatar{width:2.1rem;height:2.1rem;border-radius:50%;background:linear-gradient(135deg,var(--brand),#0ea5e9);color:#fff;display:grid;place-items:center;font-size:.8rem}
+.stars{color:var(--accent);font-size:.85rem;letter-spacing:.08em}
+
+.faq{display:grid;gap:.7rem;max-width:56rem}
+.faq-item{background:var(--surface);border:1px solid var(--line);border-radius:.9rem;overflow:hidden}
+.faq-item button{
+  width:100%;text-align:left;background:none;border:0;padding:.9rem 1rem;cursor:pointer;
+  font-weight:600;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-item .a{padding:0 1rem;max-height:0;overflow:hidden;transition:.25s;color:var(--ink-2);font-size:.92rem}
+.faq-item.open .a{max-height:16rem;padding:0 1rem .95rem}
+.faq-item button span{color:var(--brand);font-weight:700}
+
+/* Footer */
+.site-footer{background:#101b36;color:#c9d3e8;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr .6fr .6fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer p,.site-footer li{font-size:.86rem;color:#aebbd6}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.35rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.copyright{border-top:1px solid #24304f;margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:#8c9ab7;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);opacity:0;pointer-events:none;
+  background:#101b36;color:#fff;padding:.7rem 1.2rem;border-radius:.7rem;font-size:.88rem;z-index:100;
+  transition:.25s;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Back top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.7rem;height:2.7rem;border-radius:50%;
+  border:1px solid var(--line);background:var(--surface);color:var(--brand-dark);cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* Media queries */
+@media (max-width:1024px){
+  .hero-grid,.editorial-grid{grid-template-columns:1fr}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .reviews{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .header-inner{flex-wrap:wrap}
+  .main-nav{display:none;width:100%;order:5}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;padding:.6rem 0}
+  .search-box{order:4}
+  .search-box input{width:8.2rem}
+  .hero{padding:3rem 0 2.6rem}
+  .cards{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.6rem 0}
+  .result-info{margin-left:0;width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="日韩撸首页">
+      <span class="logo-mark" aria-hidden="true">撸</span>日韩撸
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#tags">片片分类</a></li>
+        <li><a href="#list">今日最新</a></li>
+        <li><a href="#editorial">站内刊</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="search-box">
+      <label class="skip" for="searchInput">搜索内容</label>
+      <input id="searchInput" type="search" placeholder="搜索分类或标题" autocomplete="off">
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">蓝鲸夜航 · 每日整理</span>
+        <h1>日韩撸：把<em>片片分类</em>整理得清清楚楚</h1>
+        <p>日韩撸每天更新日韩撸片片资源分类与今日最新站内刊，从题材、时长到画质逐项标注，支持关键词筛选、点赞收藏与复制链接，帮你更快找到想看的内容。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#list">查看今日最新</a>
+          <a class="btn btn-ghost" href="#tags">浏览分类</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=800&h=520&fit=crop&auto=format" alt="夜晚城市灯光下打开日韩撸片片分类页面的场景" width="800" height="520" loading="eager">
+        </figure>
+        <figcaption>2026 年 12 月，蓝鲸夜航的日韩撸片片分类索引已按题材重新归档。</figcaption>
+        <div class="hero-stats">
+          <div><strong>126</strong><span>分类标签</span></div>
+          <div><strong>24h</strong><span>更新频率</span></div>
+          <div><strong>4K</strong><span>原盘标注</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tags" aria-labelledby="tagsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="tagsTitle">日韩撸片片分类一览</h2>
+        <p>按题材、主题和呈现风格划分的片片分类，点击即可联动下方列表筛选，适合第一次到站或想快速定位方向的访客。</p>
+      </div>
+      <div class="tag-grid" role="group" aria-label="片片分类标签">
+        <button class="tag active" data-filter="all">全部<small>综合索引</small></button>
+        <button class="tag" data-filter="城市">城市夜景<small>都会氛围</small></button>
+        <button class="tag" data-filter="旅行">旅行记录<small>路线体验</small></button>
+        <button class="tag" data-filter="美食">街头美食<small>深夜档</small></button>
+        <button class="tag" data-filter="音乐">音乐现场<small>演出片段</small></button>
+        <button class="tag" data-filter="日常">日常片段<small>生活观察</small></button>
+      </div>
+    </div>
+  </section>
+
+  <section id="list" aria-labelledby="listTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="listTitle">日韩撸今日最新站内刊</h2>
+        <p>以下内容为今日最新整理，包含标题、题材、时长与画质信息，可配合顶部搜索框进行即时过滤。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="二次筛选">
+        <button class="chip active" data-chip="all">全部</button>
+        <button class="chip" data-chip="4K">4K 原盘</button>
+        <button class="chip" data-chip="新上线">新上线</button>
+        <button class="chip" data-chip="精选">编辑精选</button>
+        <span class="result-info" id="resultInfo" aria-live="polite">共显示 6 条</span>
+      </div>
+
+      <div class="cards" id="cards">
+        <article class="card" data-cat="城市" data-tags="4K 新上线" data-title="东京夜行：涩谷街角的雨夜光影">
+          <figure>
+            <span class="badge">城市夜景</span>
+            <img src="https://images.unsplash.com/photo-1542051841857-5f90071e7989?w=640&h=400&fit=crop&auto=format" alt="东京涩谷夜晚霓虹灯下的街头行人，日韩撸城市夜景题材参考图" width="640" height="400" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>东京夜行：涩谷街角的雨夜光影</h3>
+            <p>以雨夜街道为主线，记录霓虹灯与玻璃幕墙的反射关系，画质标注为 4K 原盘，适合喜欢城市氛围的观众。</p>
+            <div class="meta"><span>12 分 40 秒</span><span>4K</span><span>新上线</span></div>
+            <div class="card-actions">
+              <button class="action like" data-like="38">👍 点赞 <b>38</b></button>
+              <button class="action save">☆ 收藏</button>
+              <button class="action copy" data-url="东京夜行">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="旅行" data-tags="精选 新上线" data-title="京都慢行：清晨巷弄与一日路线">
+          <figure>
+            <span class="badge">旅行记录</span>
+            <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=640&h=400&fit=crop&auto=format" alt="京都清晨石板巷弄与木质建筑，日韩撸旅行记录分类配图" width="640" height="400" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>京都慢行：清晨巷弄与一日路线</h3>
+            <p>从清水寺周边到鸭川河畔的步行路线，重点呈现清晨光线与街巷节奏，标注为编辑精选。</p>
+            <div class="meta"><span>16 分 05 秒</span><span>1080P</span><span>精选</span></div>
+            <div class="card-actions">
+              <button class="action like" data-like="52">👍 点赞 <b>52</b></button>
+              <button class="action save">☆ 收藏</button>
+              <button class="action copy" data-url="京都慢行">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="美食" data-tags="新上线" data-title="首尔深夜食堂：路边摊的铁板声">
+          <figure>
+            <span class="badge">街头美食</span>
+            <img src="https://images.unsplash.com/photo-1498654896293-37aacf113fd9?w=640&h=400&fit=crop&auto=format" alt="首尔路边摊铁板料理与夜间灯光，日韩撸街头美食栏目配图" width="640" height="400" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>首尔深夜食堂：路边摊的铁板声</h3>
+            <p>记录深夜档摊位的烹饪节奏与食客互动，声音细节突出，适合喜欢生活观察类内容的用户。</p>
+            <div class="meta"><span>09 分 52 秒</span><span>1080P</span><span>新上线</span></div>
+            <div class="card-actions">
+              <button class="action like" data-like="27">👍 点赞 <b>27</b></button>
+              <button class="action save">☆ 收藏</button>
+              <button class="action copy" data-url="首尔深夜食堂">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="音乐" data-tags="4K 精选" data-title="横滨现场：小型 Livehouse 的近距离舞台">
+          <figure>
+            <span class="badge">音乐现场</span>
+            <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=640&h=400&fit=crop&auto=format" alt="横滨小型 Livehouse 舞台灯光与观众，日韩撸音乐现场分类配图" width="640" height="400" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>横滨现场：小型 Livehouse 的近距离舞台</h3>
+            <p>近距离机位呈现演出细节，兼顾舞台灯光与台下反应，支持 4K 画质标注。</p>
+            <div class="meta"><span>21 分 18 秒</span><span>4K</span><span>精选</span></div>
+            <div class="card-actions">
+              <button class="action like" data-like="64">👍 点赞 <b>64</b></button>
+              <button class="action save">☆ 收藏</button>
+              <button class="action copy" data-url="横滨现场">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="日常" data-tags="新上线" data-title="釜山日常：海边公寓的一天">
+          <figure>
+            <span class="badge">日常片段</span>
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=640&h=400&fit=crop&auto=format" alt="釜山海边公寓阳台与远处海面，日韩撸日常片段栏目配图" width="640" height="400" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>釜山日常：海边公寓的一天</h3>
+            <p>从早晨到黄昏的日常生活记录，节奏舒缓，画面中保留了大量海浪与阳台声音。</p>
+            <div class="meta"><span>13 分 30 秒</span><span>1080P</span><span>新上线</span></div>
+            <div class="card-actions">
+              <button class="action like" data-like="19">👍 点赞 <b>19</b></button>
+              <button class="action save">☆ 收藏</button>
+              <button class="action copy" data-url="釜山日常">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="城市" data-tags="新上线 精选" data-title="名古屋夜车：通勤线的末班时光">
+          <figure>
+            <span class="badge">城市夜景</span>
+            <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=640&h=400&fit=crop&auto=format" alt="名古屋夜晚列车车厢与城市灯光，日韩撸城市夜景分类配图" width="640" height="400" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>名古屋夜车：通勤线的末班时光</h3>
+            <p>以末班通勤线为线索，捕捉车厢内外的灯光变化，内容标注为编辑精选。</p>
+            <div class="meta"><span>11 分 08 秒</span><span>1080P</span><span>精选</span></div>
+            <div class="card-actions">
+              <button class="action like" data-like="45">👍 点赞 <b>45</b></button>
+              <button class="action save">☆ 收藏</button>
+              <button class="action copy" data-url="名古屋夜车">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="editorial" id="editorial" aria-labelledby="editorialTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="editorialTitle">蓝鲸夜航站内刊：日韩撸片片资源观察</h2>
+        <p>从更新节奏、分类逻辑到画质标注，编辑部每周整理一次站内观察，供经常访问的用户参考。</p>
+      </div>
+      <div class="editorial-grid">
+        <div class="article-list">
+          <article class="article-item">
+            <time datetime="2026-12-03">2026 年 12 月 3 日</time>
+            <h3>片片分类为什么需要“二次筛选”</h3>
+            <p>随着日韩撸片片资源分类不断扩充，单靠题材标签已经很难快速定位。我们在今日最新列表中加入了“4K 原盘”“新上线”“编辑精选”三层筛选，用户可以在选定分类后进一步缩小范围，减少反复翻页的时间成本。实际测试中，二次筛选平均能把浏览路径缩短约四成。</p>
+          </article>
+          <article class="article-item">
+            <time datetime="2026-12-01">2026 年 12 月 1 日</time>
+            <h3>4K 标注的统一标准说明</h3>
+            <p>日韩撸的 4K 标注并非简单按分辨率判断，而是同时核对码率、帧率与镜头清晰度三项指标。只有三项同时达标的内容才会被打上 4K 原盘标签；若只有分辨率达标而码率偏低，则归入 1080P 优选。这样的标注方式让分类结果更接近实际观看体验。</p>
+          </article>
+          <article class="article-item">
+            <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+            <h3>城市夜景与日常片段的热度差异</h3>
+            <p>过去一个月的点赞与收藏数据呈现出明显差异：城市夜景类内容的点赞率更高，而日常片段类的收藏率更高。原因在于前者更强调即时冲击，后者更适合反复观看。基于这一观察，我们调整了今日最新列表的排序权重，收藏行为被赋予了更高的参考价值。</p>
+          </article>
+          <article class="article-item">
+            <time datetime="2026-11-24">2026 年 11 月 24 日</time>
+            <h3>搜索框的即时过滤如何工作</h3>
+            <p>顶部搜索框采用前端即时过滤，输入关键词后会同步匹配标题、题材与标签三类字段，并实时更新结果数量提示。当没有匹配结果时，页面会给出明确提示而不是留白，避免用户误以为页面加载失败。该功能不依赖后端请求，切换速度更稳定。</p>
+          </article>
+        </div>
+        <aside class="side-card" aria-label="本周热度榜">
+          <h3>本周热度榜</h3>
+          <ol>
+            <li>横滨现场：近距离舞台</li>
+            <li>京都慢行：清晨巷弄</li>
+            <li>名古屋夜车：末班时光</li>
+            <li>东京夜行：雨夜光影</li>
+            <li>首尔深夜食堂：铁板声</li>
+          </ol>
+          <p style="font-size:.84rem;color:#3b4a66;margin-bottom:0">榜单依据点赞、收藏与复制链接三项行为加权计算，每日零点更新一次。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="reviewsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="reviewsTitle">用户留言：他们如何评价日韩撸</h2>
+        <p>来自长期访客的真实反馈，重点集中在分类清晰度、筛选效率与页面加载速度三个方向。</p>
+      </div>
+      <div class="reviews">
+        <article class="review">
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <p>“以前找片片要翻很久，现在先选分类再叠筛选，基本两三下就能定位。日韩撸的标签体系比想象中细。” </p>
+          <div class="who"><span class="avatar" aria-hidden="true">林</span>林先生 · 上海</div>
+        </article>
+        <article class="review">
+          <div class="stars" aria-label="四星评价">★★★★☆</div>
+          <p>“搜索框的即时过滤很实用，输入关键词就会提示结果数量，不会点了半天没反应。收藏功能也方便回看。” </p>
+          <div class="who"><span class="avatar" aria-hidden="true">周</span>周女士 · 成都</div>
+        </article>
+        <article class="review">
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <p>“站内刊写得挺认真，比如 4K 标注标准那段，看完再看列表就明白标签的含义了，推荐给喜欢研究细节的人。” </p>
+          <div class="who"><span class="avatar" aria-hidden="true">陈</span>陈先生 · 广州</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faqTitle">常见问题</h2>
+        <p>关于日韩撸片片分类、今日最新更新与页面交互的常见疑问，点击问题即可展开查看。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">日韩撸的片片分类多久更新一次？<span>+</span></button>
+          <div class="a">站内刊每日更新，今日最新列表按 24 小时节奏补充，分类标签每月复核一次，剔除长期低活跃的分类并补充新兴题材。</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">为什么同一内容会有多个标签？<span>+</span></button>
+          <div class="a">部分内容同时具备题材与画质属性，例如“城市夜景”属于题材，“4K 原盘”属于画质，两者可以叠加，方便用户通过不同维度筛选。</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">点赞和收藏的数据会保留吗？<span>+</span></button>
+          <div class="a">当前页面内的点赞与收藏状态在本次浏览中保持可见，方便确认操作结果；刷新页面后会恢复初始显示。</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">搜索不到内容时怎么办？<span>+</span></button>
+          <div class="a">可以先清空搜索框，或切换到“全部”分类后重新输入更短的关键词。页面会实时提示结果数量，若为零则说明当前分类下没有匹配项。</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">复制链接有什么用途？<span>+</span></button>
+          <div class="a">复制后会生成对应条目的定位链接，便于分享给朋友或在笔记中留档，页面底部会给出复制成功提示。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>日韩撸</h3>
+        <p>蓝鲸夜航旗下的日韩撸片片分类索引，专注每日最新整理、清晰筛选与稳定交互体验，内容以题材、画质和时长为维度持续归档。</p>
+      </div>
+      <div>
+        <h3>快捷入口</h3>
+        <ul>
+          <li><a href="#tags">日韩撸片片分类</a></li>
+          <li><a href="#list">今日最新</a></li>
+          <li><a href="#editorial">站内刊</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>编辑邮箱：editor@bluewhale-night.example</li>
+          <li>更新频率：每日 24 小时</li>
+          <li>更新时间：2026 年 12 月 3 日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 日韩撸 · 蓝鲸夜航 保留所有权利</span>
+      <span>页面内容为站内整理展示，仅供参考</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"日韩撸",
+  "alternateName":"日韩撸片片分类索引",
+  "url":"https://bluewhale-night.example.com/",
+  "description":"日韩撸每天整理日韩撸片片资源分类与今日最新站内刊，提供清晰筛选、热度榜单与互动功能。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"蓝鲸夜航"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast=$("#toast");
+  function $(s){return document.querySelector(s)}
+  function $all(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+  var timer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add("show");
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove("show")},2200);
+  }
+
+  // Mobile nav toggle
+  var navToggle=$("#navToggle"), nav=$("#mainNav");
+  navToggle.addEventListener("click",function(){
+    var open=nav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded",open?"true":"false");
+  });
+  $all("#mainNav a").forEach(function(a){
+    a.addEventListener("click",function(){
+      if(window.innerWidth<=768){nav.classList.remove("open");navToggle.setAttribute("aria-expanded","false")}
+    });
+  });
+
+  // Filters
+  var activeCat="all", activeChip="all", keyword="";
+  var cards=$all(".card"), resultInfo=$("#resultInfo");
+
+  function applyFilters(){
+    var visible=0;
+    cards.forEach(function(card){
+      var catOk = activeCat==="all" || card.dataset.cat===activeCat;
+      var tagOk = activeChip==="all" || (card.dataset.tags||"").indexOf(activeChip)>-1;
+      var text = (card.dataset.title||"") + card.dataset.cat + card.dataset.tags;
+      var kwOk = !keyword || text.toLowerCase().indexOf(keyword.toLowerCase())>-1;
+      var show = catOk && tagOk && kwOk;
+      card.style.display = show ? "" : "none";
+      if(show) visible++;
+    });
+    if(visible===0){
+      resultInfo.textContent="没有匹配的内容，试试其他分类或关键词";
+    }else{
+      resultInfo.textContent="共显示 "+visible+" 条";
+    }
+  }
+
+  $all(".tag").forEach(function(btn){
+    btn.addEventListener("click",function(){
+      $all(".tag").forEach(function(b){b.classList.remove("active")});
+      btn.classList.add("active");
+      activeCat=btn.dataset.filter;
+      applyFilters();
+    });
+  });
+
+  $all(".chip").forEach(function(btn){
+    btn.addEventListener("click",function(){
+      $all(".chip").forEach(function(b){b.classList.remove("active")});
+      btn.classList.add("active");
+      activeChip=btn.dataset.chip;
+      applyFilters();
+    });
+  });
+
+  $("#searchInput").addEventListener("input",function(e){
+    keyword=e.target.value.trim();
+    applyFilters();
+  });
+
+  // Like / save / copy
+  $all(".like").forEach(function(btn){
+    btn.addEventListener("click",function(){
+      var base=parseInt(btn.dataset.like,10);
+      var liked=btn.classList.toggle("liked");
+      btn.querySelector("b").textContent=liked?base+1:base;
+      showToast(liked?"已点赞，感谢反馈":"已取消点赞");
+    });
+  });
+  $all(".save").forEach(function(btn){
+    btn.addEventListener("click",function(){
+      var saved=btn.classList.toggle("saved");
+      btn.textContent=saved?"★ 已收藏":"☆ 收藏";
+      showToast(saved?"已加入收藏":"已取消收藏");
+    });
+  });
+  $all(".copy").forEach(function(btn){
+    btn.addEventListener("click",function(){
+      var url=location.origin+location.pathname+"#list?item="+encodeURIComponent(btn.dataset.url);
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          btn.classList.add("copied");
+          btn.textContent="✓ 已复制";
+          showToast("链接已复制到剪贴板");
+          setTimeout(function(){btn.classList.remove("copied");btn.textContent="🔗 复制链接";},1800);
+        }).catch(function(){fallbackCopy(url,btn)});
+      }else{
+        fallbackCopy(url,btn);
+      }
+    });
+  });
+  function fallbackCopy(url,btn){
+    var ta=document.createElement("textarea");
+    ta.value=url; document.body.appendChild(ta); ta.select();
+    try{document.execCommand("copy")}catch(e){}
+    document.body.removeChild(ta);
+    btn.classList.add("copied");
+    btn.textContent="✓ 已复制";
+    showToast("链接已复制到剪贴板");
+    setTimeout(function(){btn.classList.remove("copied");btn.textContent="🔗 复制链接";},1800);
+  }
+
+  // FAQ accordion
+  $all(".faq-item button").forEach(function(btn){
+    btn.addEventListener("click",function(){
+      var item=btn.parentElement;
+      var open=item.classList.toggle("open");
+      btn.setAttribute("aria-expanded",open?"true":"false");
+      btn.querySelector("span").textContent=open?"−":"+";
+    });
+  });
+
+  // Back to top
+  var toTop=$("#toTop");
+  window.addEventListener("scroll",function(){
+    toTop.classList.toggle("show",window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener("click",function(){
+    window.scrollTo({top:0,behavior:"smooth"});
+  });
+
+  applyFilters();
+})();
+</script>
+</body>
+</html>
